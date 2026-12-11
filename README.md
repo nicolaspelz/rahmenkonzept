@@ -1,0 +1,2 @@
+# rahmenkonzept
+Rahmenkonzept zur zielgruppenorientierten Kommunikation wissenschaftlicher Erkenntnisse im Forstwesen.
